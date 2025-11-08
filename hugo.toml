@@ -1,0 +1,22 @@
+baseURL = 'https://example.com/'
+languageCode = 'it-it'
+title = 'Tech & Offerte Amazon'
+theme = 'ananke'
+
+[params]
+  description = "Le migliori offerte e recensioni prodotti Amazon"
+  featured_image = '/images/banner.jpg'
+  
+[menu]
+  [[menu.main]]
+    name = 'Home'
+    url = '/'
+    weight = 1
+  [[menu.main]]
+    name = 'Chi Sono'
+    url = '/about/'
+    weight = 2
+  [[menu.main]]
+    name = 'Disclaimer'
+    url = '/disclaimer/'
+    weight = 3
